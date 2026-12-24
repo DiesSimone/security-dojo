@@ -21,6 +21,14 @@ sudo apt install openssh-server
 sudo systemctl enable --now ssh
 ```
 
+## Spiegazione comandi
+
+**1. Trovare gli indirizzi**
+`ip -br addr`: ip e' il programma utilizzato, l'opzione br significa brief, che serve per dare solo le informazioni essenziali (in questo caso solo gli indirizzi ip delle schede di rete)
+
+**2. Abilitare il servizio ssh (ssh.service)**
+`sudo systemctl enable --now ssh`: sudo permette di eseguire il comando come utente root (massimi permessi), systemctl e' il *system control*, la quale da istruzioni alla *systemd* che gestisce i servizi della macchina, enable rende l'istruzione eseguibile ogni volta che si accende la macchina (tipo avvio automatico di windows), --now opzione per avviarlo subito, ssh e' il servizio con cui deve agire 
+
 ## Risultato
 
 Ho riprovato da WSL e sono riuscito ad accedere alla VM:
